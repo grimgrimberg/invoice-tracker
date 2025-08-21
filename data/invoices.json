@@ -1,0 +1,374 @@
+{
+  "invoices": [
+    {
+      "vendor": "K.S.P.",
+      "date": "2020-06-22",
+      "invoice_number": "327325",
+      "total_amount": "710.00",
+      "items": [
+        {
+          "description": "Apple AirPods 3rd generation with MagSafe charging case",
+          "quantity": 1
+        },
+        {
+          "description": "IPTY For Apple AirPods 3 (3rd generation) Blue",
+          "quantity": 1
+        }
+      ],
+      "category": "Electronics",
+      "id": "1881b261-4d9b-4532-8c79-39fb8a790bd7",
+      "processed_date": "2025-07-30T17:28:43.560825"
+    },
+    {
+      "vendor": "Shufersal",
+      "date": "23/03/2012",
+      "invoice_number": "1090067",
+      "total_amount": 156.72,
+      "items": [
+        {
+          "description": "Red cabbage salad",
+          "amount": 15.79
+        },
+        {
+          "description": "Hummus salad Zabar 500g",
+          "amount": 12.29
+        },
+        {
+          "description": "Discount - Zabar salad item",
+          "amount": -8.08
+        },
+        {
+          "description": "Peach drink 1.5L",
+          "amount": 15.98
+        },
+        {
+          "description": "Discount - Shufersal flavored water",
+          "amount": -6.98
+        },
+        {
+          "description": "Cream 15%",
+          "amount": 8.79
+        },
+        {
+          "description": "Arabian lettuce (single)",
+          "amount": 3.99
+        },
+        {
+          "description": "Nut roll",
+          "amount": 20.0
+        },
+        {
+          "description": "Milk 3%",
+          "amount": 5.69
+        },
+        {
+          "description": "Grapefruit drink 1.5L",
+          "amount": 27.96
+        },
+        {
+          "description": "Discount - Grapefruit drink",
+          "amount": -7.96
+        },
+        {
+          "description": "Shufersal Canola oil 1L",
+          "amount": 14.79
+        },
+        {
+          "description": "Rustic Hamagzit packaging",
+          "amount": 3.29
+        },
+        {
+          "description": "Mofpufganim (product name)",
+          "amount": 2.52
+        },
+        {
+          "description": "White cheese 5 units",
+          "amount": 6.39
+        },
+        {
+          "description": "Discount - White cheese",
+          "amount": -1.39
+        },
+        {
+          "description": "Meat flakes 125g",
+          "amount": 3.78
+        },
+        {
+          "description": "Decoration candies 20 units",
+          "amount": 9.29
+        },
+        {
+          "description": "Individual cream serving 100ml",
+          "amount": 3.58
+        },
+        {
+          "description": "Shufersal White flour 1kg",
+          "amount": 3.99
+        },
+        {
+          "description": "Shufersal Table salt 1",
+          "amount": 1.95
+        },
+        {
+          "description": "Lemon dish soap 24",
+          "amount": 10.99
+        },
+        {
+          "description": "Discount - Dish soap",
+          "amount": -6.0
+        },
+        {
+          "description": "Shufersal floor wipes",
+          "amount": 6.99
+        },
+        {
+          "description": "General Price Discount",
+          "amount": -3.0
+        },
+        {
+          "description": "Shufersal grated/shredded",
+          "amount": 3.49
+        }
+      ],
+      "category": "Grocery",
+      "id": "f84594b8-0fcf-48e6-a1b1-c9a8aad48243",
+      "processed_date": "2025-07-30T17:29:18.142291"
+    },
+    {
+      "vendor": "\u05de\u05d9\u05e0\u05d9\u05de\u05e8\u05e7\u05d8 \u05d0\u05d1\u05d9",
+      "date": "30/05/2013",
+      "invoice_number": "1010226",
+      "total_amount": 60.5,
+      "items": [
+        {
+          "description": "\u05e4\u05e8\u05d5\u05e1\u05d5\u05ea \u05e1\u05dc\u05de\u05d5\u05df",
+          "quantity": 1,
+          "unit_price": 7.67,
+          "total_price": 7.67
+        },
+        {
+          "description": "\u05d8\u05d7\u05d9\u05e0\u05d4 \u05e9\u05dc \u05d0\u05d7\u05de\u05d3",
+          "quantity": 1,
+          "unit_price": 24.9,
+          "total_price": 24.9
+        },
+        {
+          "description": "\u05d1\u05e0\u05e0\u05d4",
+          "quantity": 2,
+          "unit_price": 6.54,
+          "total_price": 13.08
+        },
+        {
+          "description": "\u05e4\u05e8\u05d2' \u05d0\u05dc \u05ea\u05de\u05db\u05d4",
+          "quantity": 1,
+          "unit_price": 8.9,
+          "total_price": 8.9
+        },
+        {
+          "description": "\u05e8\u05d9\u05d1\u05e7\u05d9 20",
+          "quantity": 2,
+          "unit_price": 3.95,
+          "total_price": 7.9
+        }
+      ],
+      "category": "Grocery",
+      "id": "24e9cfc4-7b70-43c4-b800-0f2efa1f5e71",
+      "processed_date": "2025-07-30T17:29:52.674768"
+    },
+    {
+      "vendor": "\u05de\u05d9\u05e0\u05d9\u05de\u05e8\u05e7\u05d8 \u05d0\u05d1\u05d9",
+      "date": "30/05/2013",
+      "invoice_number": "1010226",
+      "total_amount": 60.5,
+      "items": [
+        {
+          "description": "\u05dc\u05d7\u05dd \u05e4\u05e8\u05d5\u05e1",
+          "quantity": 1,
+          "unit_price": 7.67,
+          "total_price": 7.67
+        },
+        {
+          "description": "\u05d8\u05d7\u05d9\u05e0\u05d4 \u05e9\u05dc \u05d0\u05e1\u05dd",
+          "quantity": 1,
+          "unit_price": 24.9,
+          "total_price": 24.9
+        },
+        {
+          "description": "\u05de\u05e0\u05d2\u05d5 \u05de\u05e8\u05d4 \u05d1\u05e1\u05dc\u05e1\u05dc\u05d4",
+          "quantity": 2,
+          "unit_price": 6.54,
+          "total_price": 13.08
+        },
+        {
+          "description": "\u05e7\u05e8\u05de\u05d1\u05d5 \u05d0\u05e1\u05dd \u05ea\u05e0\u05d5\u05d1\u05d4",
+          "quantity": 1,
+          "unit_price": 6.9,
+          "total_price": 6.9
+        },
+        {
+          "description": "\u05d3\u05d2\u05e0\u05d9 \u05d1\u05d5\u05e7\u05e8",
+          "quantity": 2,
+          "unit_price": 3.95,
+          "total_price": 7.9
+        }
+      ],
+      "category": "grocery",
+      "id": "97ebe73d-a466-4dae-82b4-f797cbcfc709",
+      "processed_date": "2025-07-30T17:43:18.719689"
+    },
+    {
+      "vendor": "\u05de\u05d9\u05e0\u05d9\u05de\u05e8\u05e7\u05d8 \u05d0\u05d1\u05d9 (Minimarket Avi)",
+      "date": "30/08/2013",
+      "invoice_number": "1010226",
+      "total_amount": 60.5,
+      "items": [
+        {
+          "description": "\u05d3\u05d2 \u05e4\u05e8\u05d5\u05dd (Fish fillet/crumbed fish)",
+          "quantity": 1,
+          "unit_price": 7.67,
+          "total_price": 7.67
+        },
+        {
+          "description": "\u05d8\u05d7\u05d9\u05e0\u05d5\u05ea \u05e9\u05dc \u05d0\u05dc\u05e2\u05d3 (Elad Tahini)",
+          "quantity": 1,
+          "unit_price": 24.9,
+          "total_price": 24.9
+        },
+        {
+          "description": "\u05e0\u05d2\u05d1 \u05de\u05e8\u05d4 \u05d1\u05de\u05d9\u05dc\u05d5\u05d9 (Negev Mara with filling)",
+          "quantity": 2,
+          "unit_price": 6.54,
+          "total_price": 13.08
+        },
+        {
+          "description": "\u05e7\u05e8\u05de\u05d1' \u05d0\u05dc \u05ea\u05de\u05d5\u05e0\u05d4 (Krembo Al Tmuna)",
+          "quantity": 1,
+          "unit_price": 6.9,
+          "total_price": 6.9
+        },
+        {
+          "description": "\u05d5\u05d9\u05d9\u05e6\u05e7\u05d9 20 (Waizky 20)",
+          "quantity": 2,
+          "unit_price": 3.95,
+          "total_price": 7.9
+        }
+      ],
+      "category": "Grocery",
+      "id": "35408267-2878-4930-820f-6f0aa4e79b36",
+      "processed_date": "2025-07-30T17:50:37.131818"
+    },
+    {
+      "vendor": "\u05de\u05d9\u05e0\u05d9\u05de\u05e8\u05e7\u05d8 \u05d0\u05d1\u05d9",
+      "date": "30/08/2013",
+      "invoice_number": "1010226",
+      "total_amount": 60.5,
+      "items": [
+        {
+          "description": "\u05e4\u05e8\u05d5\u05e1 \u05e4\u05e8\u05d5\u05dd",
+          "price": 7.67,
+          "quantity": 1
+        },
+        {
+          "description": "\u05e1\u05d3\u05e0\u05d9\u05d5\u05ea \u05e9\u05dc \u05d0\u05de\u05d3\u05df",
+          "price": 24.9,
+          "quantity": 1
+        },
+        {
+          "description": "223 \u05de\u05e8\u05d4 \u05d1\u05d8\u05e1\u05e0\u05d5",
+          "price": 6.54,
+          "quantity": 2
+        },
+        {
+          "description": "\u05e7\u05e8\u05de\u05dc\u05d9 9\u05d0 \u05de\u05ea\u05d5\u05db\u05d4",
+          "price": 6.9,
+          "quantity": 1
+        },
+        {
+          "description": "\u05d5\u05d9\u05d2\u05e4\u05d9 20",
+          "price": 3.95,
+          "quantity": 2
+        }
+      ],
+      "category": "Grocery",
+      "id": "6c876812-7be5-41fc-bd07-22f1fe279c83",
+      "processed_date": "2025-07-30T17:53:12.801592"
+    },
+    {
+      "vendor": "\u05de\u05d9\u05e0\u05d9\u05de\u05e8\u05e7\u05d8 \u05d0\u05d1\u05d9 (Minimarket Avi)",
+      "date": "2013-05-30",
+      "invoice_number": "1010226",
+      "total_amount": 60.5,
+      "items": [
+        {
+          "description": "\u05dc\u05d7\u05dd \u05e4\u05e8\u05d5\u05e1 (Sliced bread)",
+          "quantity": 1,
+          "unit_price": 7.67
+        },
+        {
+          "description": "\u05d8\u05d7\u05d9\u05e0\u05d4 \u05d0\u05dc \u05d0\u05e8\u05d6 (Al Araz Tahini)",
+          "quantity": 1,
+          "unit_price": 24.9
+        },
+        {
+          "description": "\u05d2\u05d1\u05d9\u05e0\u05d4 \u05e6\u05d4\u05d5\u05d1\u05d4 (Yellow cheese)",
+          "quantity": 2,
+          "unit_price": 6.54
+        },
+        {
+          "description": "\u05ea\u05e8\u05e0\u05d2\u05d5\u05dc \u05d0\u05d5\u05e8\u05d2\u05e0\u05d9 \u05ea\u05e0\u05d5\u05d1\u05d4 (Tnuva Organic Chicken)",
+          "quantity": 1,
+          "unit_price": 6.9
+        },
+        {
+          "description": "\u05d5\u05d9\u05d8\u05dc\u05d9 \u05d2\u05d1\u05d9\u05e0\u05d4 (Vitally Cheese)",
+          "quantity": 2,
+          "unit_price": 3.95
+        }
+      ],
+      "category": "grocery",
+      "id": "4c20dcee-4497-421d-8168-2c00993c595c",
+      "processed_date": "2025-07-30T17:53:51.359659"
+    },
+    {
+      "vendor": "Minimarket Avi",
+      "date": "2013-05-30",
+      "invoice_number": "1010226",
+      "total_amount": 60.5,
+      "items": [
+        {
+          "description": "\u05dc\u05d7\u05dd \u05e4\u05e8\u05d5\u05e1",
+          "quantity": 1,
+          "unit_price": 7.67,
+          "line_total": 7.67
+        },
+        {
+          "description": "\u05d8\u05d7\u05d9\u05e0\u05d4 \u05e9\u05dc \u05d0\u05e9\u05d3",
+          "quantity": 1,
+          "unit_price": 24.9,
+          "line_total": 24.9
+        },
+        {
+          "description": "\u05d5\u05d2\u05d1 \u05de\u05e8\u05d4 \u05d1\u05d8\u05df\u05d5\u05dd",
+          "quantity": 2,
+          "unit_price": 6.54,
+          "line_total": 13.08
+        },
+        {
+          "description": "\u05e7\u05d8\u05dc\u05d2' \u05d0\u05dc \u05d7\u05e0\u05d5\u05db\u05d4",
+          "quantity": 1,
+          "unit_price": 6.9,
+          "line_total": 6.9
+        },
+        {
+          "description": "\u05d9\u05d9\u05d9\u05e0\u05d9\u05e0\u05d9 2",
+          "quantity": 2,
+          "unit_price": 3.95,
+          "line_total": 7.9
+        }
+      ],
+      "category": "Grocery",
+      "id": "51a95207-a683-465f-85b3-bc102a4a3939",
+      "processed_date": "2025-07-30T18:15:22.268797"
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+API_KEY = "your_api_key_here"
+DATABASE_URL = "your_database_url_here"
+CHROMA_DB_PATH = "data/chroma_db"
+INVOICES_JSON_PATH = "data/invoices.json"
+GRADIO_INTERFACE_TITLE = "Invoice Tracker"
+GRADIO_INTERFACE_DESCRIPTION = "Upload your invoice images for analysis."

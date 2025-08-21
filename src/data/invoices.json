@@ -1,0 +1,197 @@
+{
+  "invoices": [
+    {
+      "vendor": "K.S.P. Computers",
+      "date": "2023-06-22",
+      "invoice_number": "327325",
+      "total_amount": 710.0,
+      "items": [
+        {
+          "description": "Apple AirPods 3rd generation with MagSafe charging case MME73AM/A",
+          "quantity": 1,
+          "unit_price": null,
+          "line_total": null
+        },
+        {
+          "description": "Apple AirPods Pro (2nd generation) MQD83AM/A",
+          "quantity": 1,
+          "unit_price": null,
+          "line_total": null
+        },
+        {
+          "description": "Fine For Apple AirPods (2nd generation) Blue 7240 pocket",
+          "quantity": 1,
+          "unit_price": null,
+          "line_total": null
+        }
+      ],
+      "category": "Electronics",
+      "id": "5d958a3e-c145-4273-b54c-5952442d3b6c",
+      "processed_date": "2025-07-30T17:16:02.636269"
+    },
+    {
+      "vendor": "Shufersal",
+      "date": "2012-03-23",
+      "invoice_number": "0008751",
+      "total_amount": "156.72",
+      "items": [
+        {
+          "description": "Red Cabbage Salad with Mayo",
+          "amount": "15.79"
+        },
+        {
+          "description": "Tzabar Hummus Salad 500g",
+          "amount": "12.29"
+        },
+        {
+          "description": "Discount",
+          "amount": "-8.08"
+        },
+        {
+          "description": "Schweppes Peach 1.5 Liter x 2",
+          "amount": "15.98"
+        },
+        {
+          "description": "Discount",
+          "amount": "-6.98"
+        },
+        {
+          "description": "Shufersal Flavored Water Club",
+          "amount": "8.79"
+        },
+        {
+          "description": "Nishol Cream 15%",
+          "amount": "3.99"
+        },
+        {
+          "description": "Arabian Lettuce - unit x 2",
+          "amount": "20.00"
+        },
+        {
+          "description": "Shkediya Milk 3% Muesli 1.5",
+          "amount": "5.69"
+        },
+        {
+          "description": "Grapefruit Xaponia 1.5 x 4",
+          "amount": "27.96"
+        },
+        {
+          "description": "Discount",
+          "amount": "-7.96"
+        },
+        {
+          "description": "Shufersal Liquid 1.5 Liter",
+          "amount": "14.79"
+        },
+        {
+          "description": "Discount",
+          "amount": "-4.79"
+        },
+        {
+          "description": "Rustic Knotted Roll",
+          "amount": "3.29"
+        },
+        {
+          "description": "Baked Goods (by weight)",
+          "amount": "2.52"
+        },
+        {
+          "description": "White Cheese + Seeds 5",
+          "amount": "6.39"
+        },
+        {
+          "description": "Flavored White Cheese 5",
+          "amount": "1.39"
+        },
+        {
+          "description": "Birthday Gift 25g x 2",
+          "amount": "3.78"
+        },
+        {
+          "description": "Shufersal Product 24",
+          "amount": "2.99"
+        },
+        {
+          "description": "Decoration Candies 20",
+          "amount": "9.29"
+        },
+        {
+          "description": "Single Serving Cream 100ml x 2",
+          "amount": "3.58"
+        },
+        {
+          "description": "Shufersal White Flour 1 kg",
+          "amount": "3.99"
+        },
+        {
+          "description": "Shufersal Table Salt 1",
+          "amount": "1.95"
+        },
+        {
+          "description": "Lemon Dish Soap 24",
+          "amount": "10.99"
+        },
+        {
+          "description": "Discount",
+          "amount": "-6.00"
+        },
+        {
+          "description": "Shufersal Floor Wipes",
+          "amount": "6.99"
+        },
+        {
+          "description": "Price Discount",
+          "amount": "-3.00"
+        },
+        {
+          "description": "Shufersal Crumbs 10",
+          "amount": "3.49"
+        }
+      ],
+      "category": "Grocery",
+      "id": "50499586-b077-47de-a3a3-b4b5bde1bbff",
+      "processed_date": "2025-07-30T17:21:50.204206"
+    },
+    {
+      "vendor": "מינימרקט אבי (Minimarket Avi)",
+      "date": "2013-08-30",
+      "invoice_number": "1010226",
+      "total_amount": 60.5,
+      "items": [
+        {
+          "description": "פחם פרוס (likely Sliced Bread)",
+          "quantity": 1,
+          "unit_price": 7.67,
+          "total_price": 7.67
+        },
+        {
+          "description": "טחינה שן אבגד (Tahini Shin Avgad)",
+          "quantity": 1,
+          "unit_price": 24.9,
+          "total_price": 24.9
+        },
+        {
+          "description": "גבי מרה בטסווי (Cheese Mera Batsoi)",
+          "quantity": 2,
+          "unit_price": 6.54,
+          "total_price": 13.08
+        },
+        {
+          "description": "קרמני איא חמודה (Kremni Aya Hamuda)",
+          "quantity": 1,
+          "unit_price": 8.9,
+          "total_price": 8.9
+        },
+        {
+          "description": "וייפי גג (likely Wafers/Snack)",
+          "quantity": 2,
+          "unit_price": 3.95,
+          "total_price": 7.9
+        }
+      ],
+      "category": "Grocery",
+      "id": "cb56e822-37b8-4cc4-81e2-1ebbb530a212",
+      "processed_date": "2025-07-30T18:26:21.502580"
+    }
+  ]
+}
